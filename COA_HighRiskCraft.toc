@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: High Risk Crafting Components
+## Notes: High Risk crafting components: drop or gather, creatures and zones, altar, final material. /hrcraft
+## Author: COA
+## Version: 1.8.1
+## SavedVariables: COA_HighRiskCraftDB
+
+Data.lua
+Map.lua
+Core.lua
